@@ -231,6 +231,7 @@ Bluecard: [PREVENTA] One Piece TCG: Illustration Box Vol. 6 (IB06)
 Bluecard: [Preventa] One Piece Card Game - Illustration Box Vol.3 
 Bluecard: [Preventa] One Piece Card Game - Illustration Box Vol.4 
 CaTeams Games: [PREVENTA] Pokémon TCG Mega Greninja ex League Battle Deck (2026)
+Cartonazo: Pokémon TCG Elite Trainer Box
 Casa de Juegos: Pokémon TCG Enhanced 2-Pack Blister - Ingles
 Casa de Juegos: Pokémon TCG – Hisuian Electrode V Box (Español)
 Casa de Juegos: Pokémon TCG – Lillie Premium Tournament Collection (Inglés)
@@ -265,7 +266,6 @@ Charizstore: [PREVENTA] Pokémon: Flowing Fist Elite Trainer Box – Inglés
 Chikov Store: League Battle Deck Pokemon TCG: Mega Lucario EX
 ChileManga: Pokemon Day 2026 Collection - Español
 Collector Center: Dice Box - Pokémon Center 2026 San Francisco (Con set de contadores)
-Collector Center: One Piece TCG: Illustration Box (IB-07)
 Collector Center: One Piece TCG: Illustration Box (IB-08)
 Collector Center: Pokemon TCG Mega Zygarde - ex Premium Collection - (Español)
 Collector Center: Pokemon TCG Mega Zygarde - ex Premium Collection - (Inglés)
@@ -276,6 +276,8 @@ Collector Center: Pokémon: Lumiose City Mini Tin (diseño al azar) - INGLÉS
 Collector Center: Pokémon: Mega Moonlit Tin (MEGA CLEFABLE) - Inglés
 Dark Light Store: Elite Trainer Box – Pokemon Go
 Dark Light Store: Pokemon Day 2026 Collection – Inglés
+Deck Kingdom: Pokémon TCG: First Partner Illustration Collection - Series 2
+Deck Kingdom: Pokémon TCG: First Partner Illustration Collection - Series 3
 Decks Cards: One Piece Mystery Pin Badge Blind Box
 Deckswap: Pokémon TCG – Mega Greninja ex Premium Collection – Español
 Deckswap: Pokémon TCG: First Partner Illustration Collection Series 2 – Español
@@ -310,7 +312,6 @@ Donquixotetcgs: Pokemon TCG - Cynthia’s Garchomp ex Premium Collection (Ingles
 Donquixotetcgs: Pokemon TCG - Hydreigon Ex & Dragapult Ex Premium Collection (Ingles)
 Donquixotetcgs: Pokemon TCG - LugiaEx & Latias Ex Premium Collection (Ingles)
 Donquixotetcgs: Pokemon TCG - Mega Kangaskhan Ex Box (Ingles)
-Donquixotetcgs: Pokemon TCG - Mega Lucario Ex Figure Collection (Ingles)
 Donquixotetcgs: Pokemon TCG - Mega Venusaur Ex Premium Collection (Ingles)
 Donquixotetcgs: Pokemon TCG - Ultra-Premium Collections Day & Night (Ingles)
 Donquixotetcgs: Pokemon TCG - Unova Victini Illustration Collection (Ingles)
@@ -410,6 +411,7 @@ El Panteón: Pin Collection [Squirtle] – Pokemon GO Ingles
 El Panteón: Pokemon GO Elite Trainer Box – Pokemon GO ESPAÑOL
 El Panteón: Pokemon GO Elite Trainer Box – Pokemon GO Ingles
 El Panteón: Pokemon GO Premium Collection  Radiant Eevee Ingles
+El Panteón: Special Collection – Team Instinct – Pokemon GO Ingles
 El Panteón: Special Collection – Team Mystic – Pokemon GO Ingles
 El Panteón: Special Collection – Team Valor – Pokemon GO Ingles
 El Reino de los Duelos: Mythical Pokemon Collection Box [Genesect] - Generations (GEN)
@@ -467,7 +469,6 @@ Filecity: Pokémon TCG: Mega Forces Tin (Mega Zeraora) (INGLÉS)
 Filecity: Pokémon TCG: Mega Greninja EX Premium Collection (INGLÉS).
 Filecity: Pokémon TCG: Mega Lucario EX League Battle Deck Case (Inglés)
 Filecity: Pokémon TCG: Mega Lucario ex Figure Collection (INGLÉS).
-Filecity: Pokémon TCG: Mega Zygarde ex Premium Collection
 Funnyko: Blind Box  Pokémon Terrarium Collection 12 Re-Ment
 Funnyko: Blind Box Pokémon Circular Diorama Collection Re-Ment
 Funnyko: Blind Box Pokémon Forest 7 Re-Ment 
@@ -498,4 +499,3 @@ Gameofmagictienda: One Piece TCG: TIN Pack SET Vol.1 - Gol D. Roger
 Gameofmagictienda: One Piece TCG: TIN Pack SET Vol.1 - Luffy 
 Gameofmagictienda: One Piece TCG: Tin pack set Vol.2 (TS-02) - Ace 
 Gameofmagictienda: One Piece TCG: Tin pack set Vol.2 (TS-02) - Luffy 
-Gameofmagictienda: One Piece TCG: Tin pack set Vol.2 (TS-02) - Sabo 
