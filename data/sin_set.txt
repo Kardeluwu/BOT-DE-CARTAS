@@ -39,6 +39,7 @@ AO Geek Store: Pokemon TCG: Salamence Ex & Reshiram Ex Premium Collection
 AO Geek Store: Pokemon: Team Rocket's Moltres ex Ultra Premium Collection
 AO Geek Store: Pokémon TCG Mega Venusaur ex Premium Collection Ingles
 AO Geek Store: Premium Card Collection : ONE PIECE FILM RED Edition
+Addictionmodel: Pokemon TCG: Team Rocket's Mewtwo ex League Battle Deck - ESPAÑOL
 Addictionmodel: Pokemon TCG: Team Rocket's Mewtwo ex League Battle Deck - INGLÉS
 Addictionmodel: Pokémon TCG: Mega Lucario ex Figure Collection – ESPAÑOL
 Addictionmodel: Pokémon TCG: Mega Lucario ex Figure Collection – INGLÉS
@@ -270,7 +271,6 @@ Collector Center: Pokemon TCG Mega Zygarde - ex Premium Collection - (Español)
 Collector Center: Pokemon TCG Mega Zygarde - ex Premium Collection - (Inglés)
 Collector Center: Pokemon TCG Pokeball Tin (Q4 2025) (Español)
 Collector Center: Pokemon TCG Pokemon Day 2026 Collection - Español
-Collector Center: Pokemon TCG Pokemon Day 2026 Collection - Ingles
 Collector Center: Pokémon TCG: Paradox Rift - Checklane Blister (Sinistea) - Inglés
 Collector Center: Pokémon: Lumiose City Mini Tin (diseño al azar) - INGLÉS
 Collector Center: Pokémon: Mega Moonlit Tin (MEGA CLEFABLE) - Inglés
@@ -450,7 +450,6 @@ Elkingo: One Piece TCG: Paramount War – Booster Pack
 Elkingo: One Piece TCG: Paramount War – Booster box
 Elkingo: One Piece TCG: Starter Deck – Big Mom
 Elkingo: Pokémon: First Partner – Illustration Collection Series 2 (ingles)
-Fenix Card Store: Pokemon TCG: First Partner- Illustration Collection Case (Series 2)
 Filecity: ONE PIECE CARD GAME Japanese 3rd ANNIVERSARY SET (Producto en Inglés)
 Filecity: One Piece Card Game - Double Pack Set Vol. 10 (DP-10)
 Filecity: One Piece Card Game - Double Pack Set Vol. 11 (DP-11)
@@ -499,3 +498,4 @@ Gameofmagictienda: One Piece TCG: Illustration Box (IB-08)
 Gameofmagictienda: One Piece TCG: Premium Card Collection - Best Selection 
 Gameofmagictienda: One Piece TCG: Premium Card Collection - Best Selection- Vol.2 
 Gameofmagictienda: One Piece TCG: Premium Card Collection - FEST 23-24 edition FEST 23-24
+Gameofmagictienda: One Piece TCG: Premium Card Collection - Live Action 
