@@ -39,11 +39,11 @@ AO Geek Store: Pokemon TCG: Salamence Ex & Reshiram Ex Premium Collection
 AO Geek Store: Pokemon: Team Rocket's Moltres ex Ultra Premium Collection
 AO Geek Store: Pokémon TCG Mega Venusaur ex Premium Collection Ingles
 AO Geek Store: Premium Card Collection : ONE PIECE FILM RED Edition
+Addictionmodel: Pokemon TCG: Team Rocket's Mewtwo ex League Battle Deck - ESPAÑOL
 Addictionmodel: Pokemon TCG: Team Rocket's Mewtwo ex League Battle Deck - INGLÉS
 Addictionmodel: Pokémon TCG: Mega Lucario ex Figure Collection – ESPAÑOL
 Addictionmodel: Pokémon TCG: Mega Lucario ex Figure Collection – INGLÉS
 Addictionmodel: Pokémon TCG: Mega Rayquaza ex Premium Tournament Collection
-Addictionmodel: [STOCK] ONE PIECE CCG: Japanese 1st Anniversary Set [INGLES]
 Apolostore: Binder Collection Pokémon 30 Anniversary
 Apolostore: Pokémon TCG Cynthia’s Garchomp EX Premium Collection
 Apolostore: Preventa- Pokémon TCG Team Rocket’s Mewtwo EX Box
@@ -282,7 +282,6 @@ Collector Center: [PREVENTA 06/02/2027] Pokémon TCG: Flowing Fists – 3-Pack B
 Collector Center: [PREVENTA 06/02/2027] Pokémon TCG: Flowing Fists – Booster Box (Español-Latam)
 Collector Center: [PREVENTA 06/02/2027] Pokémon TCG: Flowing Fists – Booster Bundle (Español)
 Collector Center: [PREVENTA 06/02/2027] Pokémon: Flowing Fist Elite Trainer Box (Español)
-Collector Center: [PREVENTA 12/02/2027] Pokémon: Mega Rayquaza ex Premium Tournament Collection (Inglés)
 Dark Light Store: Elite Trainer Box – Pokemon Go
 Dark Light Store: Pokemon Day 2026 Collection – Inglés
 Deck Kingdom: One Piece TCG : Double Pack Set Vol.5 [DP-13]
@@ -425,6 +424,7 @@ El Panteón: Pokemon GO Elite Trainer Box – Pokemon GO ESPAÑOL
 El Panteón: Pokemon GO Elite Trainer Box – Pokemon GO Ingles
 El Panteón: Pokemon GO Premium Collection  Radiant Eevee Ingles
 El Panteón: Special Collection – Team Instinct – Pokemon GO Ingles
+El Panteón: Special Collection – Team Mystic – Pokemon GO Ingles
 El Panteón: Special Collection – Team Valor – Pokemon GO Ingles
 El Reino de los Duelos: Mythical Pokemon Collection Box [Genesect] - Generations (GEN)
 El Reino de los Duelos: One Piece Card Game Double Pack Set Vol.12 DP-12
@@ -487,7 +487,6 @@ Filecity: Pokémon TCG: Mega Lucario EX League Battle Deck Case (Inglés)
 Filecity: Pokémon TCG: Mega Lucario ex Figure Collection (INGLÉS).
 Filecity: Pokémon TCG: Mega Zygarde ex Premium Collection
 Flexogames: One Piece Double Pack 11
-Flexogames: Pokémon TCG Colección ilustración Primer Compañero Serie 3
 Flexogames: Pokémon: Mega Forces Tin (Q3 2026)
 Funnyko: Blind Box  Pokémon Terrarium Collection 12 Re-Ment
 Funnyko: Blind Box Pokémon Circular Diorama Collection Re-Ment
@@ -499,3 +498,4 @@ Funnyko: Llavero Portacarta Pokémon TCG  (Edición coleccionable)
 Funnyko: Pokemon TCG Mega Greninja ex Premium Collection (INGLÉS)
 Funnyko: Pokémon Colección con Pin Deluxe - Primeros compañeros (ESPAÑOL)
 Gameofmagictienda: * Preventa * Pokemon TCG: Trick or Trade BOOster Bundle - (Inglés) 
+Gameofmagictienda: **PREVENTA 05/12** PKM TCG S&V - PE - Premium Figure Collection English 
