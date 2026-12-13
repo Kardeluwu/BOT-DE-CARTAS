@@ -40,8 +40,6 @@ AO Geek Store: Pokemon: Team Rocket's Moltres ex Ultra Premium Collection
 AO Geek Store: Pokémon TCG Mega Venusaur ex Premium Collection Ingles
 AO Geek Store: Premium Card Collection : ONE PIECE FILM RED Edition
 Addictionmodel: Pokemon TCG: Team Rocket's Mewtwo ex League Battle Deck - ESPAÑOL
-Addictionmodel: Pokemon TCG: Team Rocket's Mewtwo ex League Battle Deck - INGLÉS
-Addictionmodel: Pokémon TCG: Mega Lucario ex Figure Collection – ESPAÑOL
 Addictionmodel: Pokémon TCG: Mega Lucario ex Figure Collection – INGLÉS
 Addictionmodel: Pokémon TCG: Mega Rayquaza ex Premium Tournament Collection
 Apolostore: Binder Collection Pokémon 30 Anniversary
@@ -499,3 +497,5 @@ Funnyko: Pokémon Colección con Pin Deluxe - Primeros compañeros (ESPAÑOL)
 Gameofmagictienda: * Preventa * Pokemon TCG: Trick or Trade BOOster Bundle - (Inglés) 
 Gameofmagictienda: **PREVENTA 05/12** PKM TCG S&V - PE - Premium Figure Collection English 
 Gameofmagictienda: **PREVENTA 05/12** PKM TCG S&V - PE - Premium Figure Collection Español 
+Gameofmagictienda: Cartas Pokemon: Stellar Crown - Booster Bundle Español 
+Gameofmagictienda: Mazo Pokemon TCG Melmetal ex Battle Deck Ingles 
