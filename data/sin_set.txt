@@ -39,8 +39,6 @@ AO Geek Store: Pokemon TCG: Salamence Ex & Reshiram Ex Premium Collection
 AO Geek Store: Pokemon: Team Rocket's Moltres ex Ultra Premium Collection
 AO Geek Store: Pokémon TCG Mega Venusaur ex Premium Collection Ingles
 AO Geek Store: Premium Card Collection : ONE PIECE FILM RED Edition
-Addictionmodel: Pokemon TCG: Team Rocket's Mewtwo ex League Battle Deck - ESPAÑOL
-Addictionmodel: Pokemon TCG: Team Rocket's Mewtwo ex League Battle Deck - INGLÉS
 Addictionmodel: Pokémon TCG: Mega Lucario ex Figure Collection – INGLÉS
 Addictionmodel: Pokémon TCG: Mega Rayquaza ex Premium Tournament Collection
 Addictionmodel: [STOCK] ONE PIECE CCG: Japanese 1st Anniversary Set [INGLES]
@@ -243,7 +241,6 @@ Casa de Juegos: Pokémon TCG – Lumiose City Mini Tin, Diseño al Azar (Inglés
 Casa de Juegos: Pokémon TCG – Mega Battle Deck Mega Diancie (Inglés)
 Casa de Juegos: Pokémon TCG – Mega Charizard X Ultra Premium Collection (Inglés)
 Casa de Juegos: Pokémon TCG – Mega Latias ex Box (Español)
-Casa de Juegos: Pokémon TCG – Mega Lucario ex League Battle Deck (Inglés)
 Casa de Juegos: Pokémon TCG – Mega Moonlit Tin: Mega Clefable (Inglés)
 Casa de Juegos: Pokémon TCG – Mega Moonlit Tin: Mega Gengar (Inglés)
 Casa de Juegos: Pokémon TCG – Mega Venusaur ex Premium Collection (Español)
@@ -255,17 +252,6 @@ Casa de Juegos: Pokémon TCG – Slashing Legends Tin Koraidon ex y Zacian ex (E
 Casa de Juegos: Pokémon TCG – Team Rocket's Mewtwo ex Box (Inglés / Español)
 Casa de Juegos: Pokémon TCG – Team Rocket's Mewtwo ex League Battle Deck (Inglés)
 Casa de Juegos: Pokémon TCG – Twilight Masquerade Sobres (Español)
-Charizstore: ONE PIECE : IB08 Illustration Box Vol.8
-Charizstore: Pokemon TCG Mega Latias ex Box – Español
-Charizstore: Pokemon TCG Mega Latias ex Box – Inglés
-Charizstore: Pokémon Day 2026 Collection – INGLES
-Charizstore: Pokémon TCG Shrouded Fable Kingambit Box – Español
-Charizstore: Pokémon Tcg Hidden Fates Premium Power Collection  – Español
-Charizstore: SET DADOS POKÉMON (DADOS ETB)
-Charizstore: [PREVENTA] Pokémon: Flowing Fist 3-Blister Pack – Inglés
-Charizstore: [PREVENTA] Pokémon: Flowing Fist Booster Bundle – Inglés
-Charizstore: [PREVENTA] Pokémon: Flowing Fist Booster Display – Inglés
-Charizstore: [PREVENTA] Pokémon: Flowing Fist Elite Trainer Box – Inglés
 Chikov Store: League Battle Deck Pokemon TCG: Mega Lucario EX
 Chikov Store: Preventa One Piece TCG Heroines Gift Collection
 ChileManga: Pokemon Day 2026 Collection - Español
@@ -274,7 +260,6 @@ Collector Center: Pokemon TCG Mega Latias ex Box - Español
 Collector Center: Pokemon TCG Mega Zygarde - ex Premium Collection - (Español)
 Collector Center: Pokemon TCG Mega Zygarde - ex Premium Collection - (Inglés)
 Collector Center: Pokemon TCG Pokeball Tin (Q4 2025) (Español)
-Collector Center: Pokemon TCG Pokemon Day 2026 Collection - Español
 Collector Center: Pokemon TCG Pokemon Day 2026 Collection - Ingles
 Collector Center: Pokémon TCG: Paradox Rift - Checklane Blister (Sinistea) - Inglés
 Collector Center: Pokémon: Lumiose City Mini Tin (diseño al azar) - INGLÉS
@@ -294,12 +279,12 @@ Deckswap: Pokémon TCG: First Partner Illustration Collection Series 2 – Espa�
 Deckswap: Pokémon TCG: First Partner Illustration Collection Series 2 – Inglés
 Deckswap: Pokémon TCG: First Partner Illustration Collection Series 3 – Español
 Deckswap: Pokémon TCG: First Partner Illustration Collection Series 3 – Inglés
-Deckswap: Pokémon TCG: Mega Charizard Tin – Inglés
 Deckswap: Pokémon TCG: Mega Kangaskhan ex Box – Español
 Deckswap: Pokémon TCG: Mega Lucario Ex League Battle Deck – Inglés
 Deckswap: Pokémon TCG: Mega Moonlit Tin – Español
 Deckswap: Pokémon TCG: Mega Moonlit Tin – Inglés
 Deckswap: Pokémon TCG: Mega-Venusaur Premium Collection – Español
+Deckswap: Pokémon TCG: Obsidian Flames Booster Pack – Español
 Deckswap: Pokémon TCG: Obsidian Flames Box – Español
 Deckswap: Pokémon TCG: Pokémon Day 2026 Collection – Inglés
 Deckswap: Pokémon TCG: Silver Tempest Booster Box – Español
@@ -418,15 +403,6 @@ El Arcanista: Pokémon TCG · Mega Lucario ex · League Battle Deck · Inglés/ 
 El Arcanista: Pokémon TCG · Mega Zygarde ex · Premium Collection · Inglés
 El Arcanista: Pokémon TCG · Team Rocket's Mewtwo ex · Box · Inglés
 El Arcanista: Pokémon TCG · Tinieblas Umbrías · Elite Trainer Box (ETB) · Español
-El Panteón: Pin Collection [Bulbasaur] – Pokemon GO Ingles
-El Panteón: Pin Collection [Charmander] – Pokemon GO Ingles
-El Panteón: Pin Collection [Squirtle] – Pokemon GO Ingles
-El Panteón: Pokemon GO Elite Trainer Box – Pokemon GO ESPAÑOL
-El Panteón: Pokemon GO Elite Trainer Box – Pokemon GO Ingles
-El Panteón: Pokemon GO Premium Collection  Radiant Eevee Ingles
-El Panteón: Special Collection – Team Instinct – Pokemon GO Ingles
-El Panteón: Special Collection – Team Mystic – Pokemon GO Ingles
-El Panteón: Special Collection – Team Valor – Pokemon GO Ingles
 El Reino de los Duelos: Mythical Pokemon Collection Box [Genesect] - Generations (GEN)
 El Reino de los Duelos: One Piece Card Game Double Pack Set Vol.12 DP-12
 El Reino de los Duelos: One Piece Card Game: (DF03) Devil Fruits Collection Vol.3
@@ -499,3 +475,27 @@ Funnyko: Dec Box DonDon Donkan Yan? (Pokémon Center)
 Funnyko: Llavero Portacarta Pokémon TCG  (Edición coleccionable)
 Funnyko: Pokemon TCG Mega Greninja ex Premium Collection (INGLÉS)
 Funnyko: Pokémon Colección con Pin Deluxe - Primeros compañeros (ESPAÑOL)
+Funnyko: Pokémon Ditto Pemium Collection (INGLÉS)
+Gameofmagictienda: * Preventa * Pokemon TCG: Trick or Trade BOOster Bundle - (Inglés) 
+Gameofmagictienda: **PREVENTA 05/12** PKM TCG S&V - PE - Premium Figure Collection English 
+Gameofmagictienda: **PREVENTA 05/12** PKM TCG S&V - PE - Premium Figure Collection Español 
+Gameofmagictienda: Cartas Pokemon: Stellar Crown - Booster Bundle Español 
+Gameofmagictienda: Mazo Pokemon TCG Melmetal ex Battle Deck Ingles 
+Gameofmagictienda: Mazo de Pokemon - V Battle Deck Gardevoir - Inglés 
+Gameofmagictienda: One Piece CCG: Don!! Storage Box 
+Gameofmagictienda: One Piece CCG: Premium Card Collection - 25th Edition 
+Gameofmagictienda: One Piece CCG: Storage Box - Standard Black 
+Gameofmagictienda: One Piece TCG: Devil Fruits Collection Vol.2 Devil Fruits
+Gameofmagictienda: One Piece TCG: Double Pack Set Volume 1 (DP01) 
+Gameofmagictienda: One Piece TCG: Gift Collection 2023 (GC-01) 
+Gameofmagictienda: One Piece TCG: Illustration Box (IB-03) 
+Gameofmagictienda: One Piece TCG: Illustration Box (IB-04) 
+Gameofmagictienda: One Piece TCG: Illustration Box (IB-07) 
+Gameofmagictienda: One Piece TCG: Illustration Box (IB-08) 
+Gameofmagictienda: One Piece TCG: Premium Card Collection - Best Selection 
+Gameofmagictienda: One Piece TCG: Premium Card Collection - Best Selection- Vol.2 
+Gameofmagictienda: One Piece TCG: Premium Card Collection - FEST 23-24 edition FEST 23-24
+Gameofmagictienda: One Piece TCG: Premium Card Collection - Live Action 
+Gameofmagictienda: One Piece TCG: TIN Pack SET Vol.1 - Gol D. Roger 
+Gameofmagictienda: One Piece TCG: TIN Pack SET Vol.1 - Luffy 
+Gameofmagictienda: One Piece TCG: Tin pack set Vol.2 (TS-02) - Ace 
