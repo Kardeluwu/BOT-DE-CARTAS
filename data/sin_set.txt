@@ -39,6 +39,10 @@ AO Geek Store: Pokemon TCG: Salamence Ex & Reshiram Ex Premium Collection
 AO Geek Store: Pokemon: Team Rocket's Moltres ex Ultra Premium Collection
 AO Geek Store: Pokémon TCG Mega Venusaur ex Premium Collection Ingles
 AO Geek Store: Premium Card Collection : ONE PIECE FILM RED Edition
+Addictionmodel: Pokemon TCG: Mega Charizard X EX Ultra-Premium Collection(INGLES)
+Addictionmodel: Pokemon TCG: Team Rocket's Mewtwo ex League Battle Deck - ESPAÑOL
+Addictionmodel: Pokemon TCG: Team Rocket's Mewtwo ex League Battle Deck - INGLÉS
+Addictionmodel: Pokémon TCG: Mega Lucario ex Figure Collection – ESPAÑOL
 Addictionmodel: Pokémon TCG: Mega Lucario ex Figure Collection – INGLÉS
 Addictionmodel: Pokémon TCG: Mega Rayquaza ex Premium Tournament Collection
 Addictionmodel: [STOCK] ONE PIECE CCG: Japanese 1st Anniversary Set [INGLES]
@@ -59,7 +63,6 @@ Arcadia Collects: Pokemon TCG - Mega Battle Deck - Mega Gengar ex (ESPAÑOL)
 Arcadia Collects: Pokemon TCG - Mega Battle Deck - Mega Gengar ex (INGLES)
 Arcadia Collects: Pokemon TCG - Mega Lucario ex League Battle Deck (ESPAÑOL)
 Arcadia Collects: Pokemon TCG - Series 3 First Partner Illustration Collection 30 Anniversary (ESPAÑOL)
-Arcadia Collects: Pokemon TCG - Series 3 First Partner Illustration Collection 30 Anniversary (INGLES)
 Arcadia Collects: Pokemon TCG - Team Rocket’s Mewtwo ex League Battle Deck (INGLES)
 Arcadia Collects: Pokemon TCG: Crown Zenith Pin Collection INGLES (Sword & Shield)
 Arcadia Collects: Pokemon TCG: Galar Pals Mini Tin Sueltas INGLES (Sword & Shield)
@@ -107,7 +110,7 @@ Arkanatcg: Pokemon Paradise Dragona - Sobres [Japonés]
 Arkanatcg: Pokemon Team Rocket’s Mewtwo ex League Battle Deck [INGLÉS]
 Arkanatcg: Pokemon Terastal Festival ex - Caja de Sobres [Japonés]
 Arkanatcg: Pokemon Terastal Festival ex - Sobres [Japonés]
-Bigbang: Pokémon Day 2026 Collection ESPAÑOL
+Bigbang: 2° Selección Pokémon Day 2026 Collection ESPAÑOL
 Bluecard: Model Kit - One Piece Going-Merry (Grand Ship Collection) 
 Bluecard: Model Kit - One Piece Thousand Sunny (Grand Ship Collection) 
 Bluecard: One Piece CG: Illustration Box 7 [IB07] Stock para torneo
@@ -274,7 +277,6 @@ Deck Kingdom: One Piece TCG : Double Pack Set Vol.5 [DP-13]
 Deck Kingdom: Pokémon TCG: First Partner Illustration Collection - Series 2
 Deck Kingdom: Pokémon TCG: First Partner Illustration Collection - Series 3
 Decks Cards: One Piece Mystery Pin Badge Blind Box
-Deckswap: Pokémon TCG – Mega Greninja ex Premium Collection – Español
 Deckswap: Pokémon TCG: First Partner Illustration Collection Series 2 – Español
 Deckswap: Pokémon TCG: First Partner Illustration Collection Series 2 – Inglés
 Deckswap: Pokémon TCG: First Partner Illustration Collection Series 3 – Español
@@ -283,7 +285,6 @@ Deckswap: Pokémon TCG: Mega Kangaskhan ex Box – Español
 Deckswap: Pokémon TCG: Mega Lucario Ex League Battle Deck – Inglés
 Deckswap: Pokémon TCG: Mega Moonlit Tin – Español
 Deckswap: Pokémon TCG: Mega Moonlit Tin – Inglés
-Deckswap: Pokémon TCG: Mega-Venusaur Premium Collection – Español
 Deckswap: Pokémon TCG: Obsidian Flames Booster Pack – Español
 Deckswap: Pokémon TCG: Obsidian Flames Box – Español
 Deckswap: Pokémon TCG: Pokémon Day 2026 Collection – Inglés
@@ -403,6 +404,7 @@ El Arcanista: Pokémon TCG · Mega Lucario ex · League Battle Deck · Inglés/ 
 El Arcanista: Pokémon TCG · Mega Zygarde ex · Premium Collection · Inglés
 El Arcanista: Pokémon TCG · Team Rocket's Mewtwo ex · Box · Inglés
 El Arcanista: Pokémon TCG · Tinieblas Umbrías · Elite Trainer Box (ETB) · Español
+El Reino de los Duelos: Double Pack Set One Piece Card Game: Vol.13 (DP-13)
 El Reino de los Duelos: Mythical Pokemon Collection Box [Genesect] - Generations (GEN)
 El Reino de los Duelos: One Piece Card Game Double Pack Set Vol.12 DP-12
 El Reino de los Duelos: One Piece Card Game: (DF03) Devil Fruits Collection Vol.3
@@ -441,6 +443,7 @@ Elkingo: One Piece TCG: Paramount War – Booster Pack
 Elkingo: One Piece TCG: Paramount War – Booster box
 Elkingo: One Piece TCG: Starter Deck – Big Mom
 Elkingo: Pokémon: First Partner – Illustration Collection Series 2 (ingles)
+Fenix Card Store: Pokemon TCG Mega Lucario ex League Battle Deck Inglés
 Filecity: ONE PIECE CARD GAME Japanese 3rd ANNIVERSARY SET (Producto en Inglés)
 Filecity: One Piece Card Game - Double Pack Set Vol. 10 (DP-10)
 Filecity: One Piece Card Game - Double Pack Set Vol. 11 (DP-11)
@@ -496,6 +499,3 @@ Gameofmagictienda: One Piece TCG: Premium Card Collection - Best Selection
 Gameofmagictienda: One Piece TCG: Premium Card Collection - Best Selection- Vol.2 
 Gameofmagictienda: One Piece TCG: Premium Card Collection - FEST 23-24 edition FEST 23-24
 Gameofmagictienda: One Piece TCG: Premium Card Collection - Live Action 
-Gameofmagictienda: One Piece TCG: TIN Pack SET Vol.1 - Gol D. Roger 
-Gameofmagictienda: One Piece TCG: TIN Pack SET Vol.1 - Luffy 
-Gameofmagictienda: One Piece TCG: Tin pack set Vol.2 (TS-02) - Ace 
