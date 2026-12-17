@@ -271,7 +271,6 @@ Collector Center: Pokemon TCG Mega Zygarde - ex Premium Collection - (Español)
 Collector Center: Pokemon TCG Pokeball Tin (Q4 2025) (Español)
 Collector Center: Pokemon TCG Pokemon Day 2026 Collection - Ingles
 Collector Center: Pokémon TCG: Paradox Rift - Checklane Blister (Sinistea) - Inglés
-Collector Center: Pokémon: Lumiose City Mini Tin (diseño al azar) - INGLÉS
 Collector Center: Pokémon: Mega Moonlit Tin (MEGA CLEFABLE) - Inglés
 Collector Center: [PREVENTA 06/02/2027] Pokémon TCG: Flowing Fists – 3-Pack Blister (Español-latam)
 Collector Center: [PREVENTA 06/02/2027] Pokémon TCG: Flowing Fists – Booster Box (Español-Latam)
@@ -460,13 +459,11 @@ Elkingo: One Piece TCG: Starter Deck – Big Mom
 Elkingo: Pokémon: First Partner – Illustration Collection Series 2 (ingles)
 Fenix Card Store: PREVENTA Pokemon TCG: Mega Greninja ex League Battle Deck
 Filecity: ONE PIECE CARD GAME Japanese 3rd ANNIVERSARY SET (Producto en Inglés)
-Filecity: One Piece Card Game - Double Pack Set Vol. 10 (DP-10)
 Filecity: One Piece Card Game - Double Pack Set Vol. 11 (DP-11)
-Filecity: One Piece Card Game - Double Pack Set Vol. 7 (DP-07)
+Filecity: One Piece Card Game - Double Pack Set Vol. 12 (DP-12)
 Filecity: One Piece Card Game - Premium Card Collection - Best Selection Vol. 2-
 Filecity: One Piece Card Game - Tin Pack Set Vol. 1 TS-01 (Diseño al azar)
 Filecity: One Piece Card Game - Tin Pack Set Vol. 2 TS-02 (Diseño al azar)
-Filecity: One Piece Card Game DF02 Devil Fruits Collection Vol. 2
 Filecity: One Piece Card Game DF03 Devil Fruits Collection Vol. 3
 Filecity: One Piece Card Game Illustration Box (IB-03)
 Filecity: One Piece Card Game Illustration Box (IB-04)
@@ -499,3 +496,6 @@ Gameofmagictienda: Mazo Pokemon TCG Melmetal ex Battle Deck Ingles
 Gameofmagictienda: Mazo de Pokemon - V Battle Deck Gardevoir - Inglés 
 Gameofmagictienda: One Piece CCG: Don!! Storage Box 
 Gameofmagictienda: One Piece CCG: Premium Card Collection - 25th Edition 
+Gameofmagictienda: One Piece CCG: Storage Box - Standard Black 
+Gameofmagictienda: One Piece TCG: Devil Fruits Collection Vol.2 Devil Fruits
+Gameofmagictienda: One Piece TCG: Double Pack Set Volume 1 (DP01) 
