@@ -267,6 +267,7 @@ Collector Center: Dice Box - Pokémon Center 2026 San Francisco (Con set de cont
 Collector Center: Pokemon TCG Mega Zygarde - ex Premium Collection - (Español)
 Collector Center: Pokemon TCG Pokeball Tin (Q4 2025) (Español)
 Collector Center: Pokemon TCG Pokemon Day 2026 Collection - Ingles
+Collector Center: Pokémon TCG: Delta Reignt - Checklane Blister (Spritzee) - Inglés
 Collector Center: Pokémon TCG: Paradox Rift - Checklane Blister (Sinistea) - Inglés
 Collector Center: Pokémon: Mega Moonlit Tin (MEGA CLEFABLE) - Inglés
 Collector Center: [PREVENTA 06/02/2027] Pokémon TCG: Flowing Fists – 3-Pack Blister (Español-latam)
@@ -458,7 +459,6 @@ Elkingo: One Piece TCG: Paramount War – Booster box
 Elkingo: One Piece TCG: Starter Deck – Big Mom
 Elkingo: Pokémon: First Partner – Illustration Collection Series 2 (ingles)
 Fenix Card Store: PREVENTA Pokemon TCG: Mega Greninja ex League Battle Deck
-Fenix Card Store: PREVENTA Pokemon TCG: Unova Heavy Hitters Premium Collection Case
 Filecity: ONE PIECE CARD GAME Japanese 3rd ANNIVERSARY SET (Producto en Inglés)
 Filecity: One Piece Card Game - Double Pack Set Vol. 11 (DP-11)
 Filecity: One Piece Card Game - Double Pack Set Vol. 12 (DP-12)
@@ -480,8 +480,6 @@ Filecity: Pokémon TCG: Mega Greninja EX Premium Collection (INGLÉS).
 Filecity: Pokémon TCG: Mega Lucario EX League Battle Deck Case (Inglés)
 Filecity: Pokémon TCG: Mega Lucario ex Figure Collection (INGLÉS).
 Filecity: Pokémon TCG: Mega Zygarde ex Premium Collection
-Flexogames: One Piece Double Pack 11
-Flexogames: Pokémon: Mega Forces Tin (Q3 2026)
 Funnyko: Blind Box  Pokémon Terrarium Collection 12 Re-Ment
 Funnyko: Blind Box Pokémon Circular Diorama Collection Re-Ment
 Funnyko: Blind Box Pokémon Forest 7 Re-Ment 
@@ -499,3 +497,5 @@ Gameofmagictienda: Cartas Pokemon: Stellar Crown - Booster Bundle Español
 Gameofmagictienda: Mazo Pokemon TCG Melmetal ex Battle Deck Ingles 
 Gameofmagictienda: Mazo de Pokemon - V Battle Deck Gardevoir - Inglés 
 Gameofmagictienda: One Piece CCG: Don!! Storage Box 
+Gameofmagictienda: One Piece CCG: Premium Card Collection - 25th Edition 
+Gameofmagictienda: One Piece CCG: Storage Box - Standard Black 
