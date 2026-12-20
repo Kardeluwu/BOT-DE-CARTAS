@@ -40,6 +40,7 @@ AO Geek Store: Pokemon: Team Rocket's Moltres ex Ultra Premium Collection
 AO Geek Store: Pokémon TCG Mega Venusaur ex Premium Collection Ingles
 AO Geek Store: Pokémon TCG: Unova Heavy Hitters Premium Collection [INGLES]
 AO Geek Store: Premium Card Collection : ONE PIECE FILM RED Edition
+Addictionmodel: Pokemon TCG: Team Rocket's Mewtwo ex League Battle Deck - ESPAÑOL
 Addictionmodel: Pokémon TCG: Mega Rayquaza ex Premium Tournament Collection
 Addictionmodel: [STOCK] ONE PIECE CCG: Japanese 1st Anniversary Set [INGLES]
 Apolostore: Binder Collection Pokémon 30 Anniversary
@@ -395,7 +396,6 @@ Dyskeu: Pokémon TCG: First Partner- Illustration Collection  (Series 2)- Inglé
 Dyskeu: Pokémon TCG: Llamas Obsidianas | Sobre | Español
 Dyskeu: Pokémon TCG: Mega Greninja ex League Battle Deck Inglés
 Dyskeu: Pokémon TCG: Origen Perdido | Sobre | Español
-Dyskeu: Pokémon TCG: Surging Spark | Sobre Blister | Español
 Dyskeu: Pokémon TCG: Tinieblas Umbrias | Sobre | Español
 Dyskeu: Pokémon Team Rocket Tin Nidoking Inglés
 Dyskeu: Pokémon Team Rocket Tin Persian Inglés
@@ -479,8 +479,6 @@ Filecity: Pokémon TCG: Mega Forces Tin (Mega Zeraora) (INGLÉS)
 Filecity: Pokémon TCG: Mega Greninja EX Premium Collection (INGLÉS).
 Filecity: Pokémon TCG: Mega Lucario EX League Battle Deck Case (Inglés)
 Filecity: Pokémon TCG: Mega Lucario ex Figure Collection (INGLÉS).
-Flexogames: One Piece Double Pack 11
-Flexogames: Pokémon: Mega Forces Tin (Q3 2026)
 Funnyko: Blind Box  Pokémon Terrarium Collection 12 Re-Ment
 Funnyko: Blind Box Pokémon Circular Diorama Collection Re-Ment
 Funnyko: Blind Box Pokémon Forest 7 Re-Ment 
@@ -499,3 +497,5 @@ Gameofmagictienda: Mazo Pokemon TCG Melmetal ex Battle Deck Ingles
 Gameofmagictienda: Mazo de Pokemon - V Battle Deck Gardevoir - Inglés 
 Gameofmagictienda: One Piece CCG: Don!! Storage Box 
 Gameofmagictienda: One Piece CCG: Premium Card Collection - 25th Edition 
+Gameofmagictienda: One Piece CCG: Storage Box - Standard Black 
+Gameofmagictienda: One Piece TCG: Devil Fruits Collection Vol.2 Devil Fruits
