@@ -241,7 +241,6 @@ Casa de Juegos: Pokémon TCG – Mega Latias ex Box (Español)
 Casa de Juegos: Pokémon TCG – Mega Moonlit Tin: Mega Clefable (Inglés)
 Casa de Juegos: Pokémon TCG – Mega Moonlit Tin: Mega Gengar (Inglés)
 Casa de Juegos: Pokémon TCG – Mega Venusaur ex Premium Collection (Español)
-Casa de Juegos: Pokémon TCG – Mega Venusaur ex Premium Collection (Inglés)
 Casa de Juegos: Pokémon TCG – Obsidian Flames Sobres (Inglés)
 Casa de Juegos: Pokémon TCG – Paradox Rift Sobres (Español)
 Casa de Juegos: Pokémon TCG – Rival Battle Deck Steven (Inglés / Español)
@@ -499,3 +498,4 @@ Funnyko: Pokémon Colección con Pin Deluxe - Primeros compañeros (ESPAÑOL)
 Funnyko: Pokémon Ditto Pemium Collection (INGLÉS)
 Gameofmagictienda: * Preventa * Pokemon TCG: Trick or Trade BOOster Bundle - (Inglés) 
 Gameofmagictienda: **PREVENTA 05/12** PKM TCG S&V - PE - Premium Figure Collection English 
+Gameofmagictienda: **PREVENTA 05/12** PKM TCG S&V - PE - Premium Figure Collection Español 
