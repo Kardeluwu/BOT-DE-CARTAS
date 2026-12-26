@@ -234,12 +234,13 @@ Bluecard: [PREVENTA] One Piece TCG: Illustration Box Vol. 5 (IB05)
 Bluecard: [PREVENTA] One Piece TCG: Illustration Box Vol. 6 (IB06) 
 Bluecard: [Preventa] One Piece Card Game - Illustration Box Vol.3 
 Bluecard: [Preventa] One Piece Card Game - Illustration Box Vol.4 
-Casa de Juegos: Pokémon TCG Enhanced 2-Pack Blister - Ingles
+Casa de Juegos: Pokémon TCG – Enhanced 2-Pack Blister (Inglés)
 Casa de Juegos: Pokémon TCG – Hisuian Electrode V Box (Español)
 Casa de Juegos: Pokémon TCG – Lillie Premium Tournament Collection (Inglés)
 Casa de Juegos: Pokémon TCG – Lumiose City Mini Tin, Diseño al Azar (Inglés)
 Casa de Juegos: Pokémon TCG – Mega Battle Deck Mega Diancie (Inglés)
 Casa de Juegos: Pokémon TCG – Mega Charizard X Ultra Premium Collection (Inglés)
+Casa de Juegos: Pokémon TCG – Mega Forces Tin (Inglés)
 Casa de Juegos: Pokémon TCG – Mega Latias ex Box (Español)
 Casa de Juegos: Pokémon TCG – Mega Moonlit Tin: Mega Clefable (Inglés)
 Casa de Juegos: Pokémon TCG – Mega Moonlit Tin: Mega Gengar (Inglés)
@@ -498,4 +499,3 @@ Gameofmagictienda: One Piece CCG: Storage Box - Standard Black
 Gameofmagictienda: One Piece TCG: Devil Fruits Collection Vol.2 Devil Fruits
 Gameofmagictienda: One Piece TCG: Double Pack Set Volume 1 (DP01) 
 Gameofmagictienda: One Piece TCG: Gift Collection 2023 (GC-01) 
-Gameofmagictienda: One Piece TCG: Illustration Box (IB-03) 
