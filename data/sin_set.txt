@@ -42,6 +42,7 @@ AO Geek Store: Pokemon: Team Rocket's Moltres ex Ultra Premium Collection
 AO Geek Store: Pokémon TCG Mega Venusaur ex Premium Collection Ingles
 AO Geek Store: Pokémon TCG: Unova Heavy Hitters Premium Collection [INGLES]
 AO Geek Store: Premium Card Collection : ONE PIECE FILM RED Edition
+Addictionmodel: Pokemon TCG: Mega Charizard X EX Ultra-Premium Collection(INGLES)
 Addictionmodel: Pokemon TCG: Team Rocket's Mewtwo ex League Battle Deck - ESPAÑOL
 Addictionmodel: Pokemon TCG: Team Rocket's Mewtwo ex League Battle Deck - INGLÉS
 Addictionmodel: Pokémon TCG: Mega Lucario ex Figure Collection – ESPAÑOL
@@ -498,4 +499,3 @@ Gameofmagictienda: One Piece CCG: Don!! Storage Box
 Gameofmagictienda: One Piece CCG: Premium Card Collection - 25th Edition 
 Gameofmagictienda: One Piece CCG: Storage Box - Standard Black 
 Gameofmagictienda: One Piece TCG: Devil Fruits Collection Vol.2 Devil Fruits
-Gameofmagictienda: One Piece TCG: Double Pack Set Volume 1 (DP01) 
