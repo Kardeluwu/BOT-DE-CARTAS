@@ -1,0 +1,40 @@
+name: Escaner japones
+
+on:
+  schedule:
+    - cron: "23 21 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/escaner.yml", "escaner/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: escaner
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install --no-save --no-package-lock sharp@0.33.5
+      - run: node escaner/construir.mjs
+      - name: Guardar datos
+        run: |
+          git config user.name "pulse-bot"
+          git config user.email "pulse-bot@users.noreply.github.com"
+          git add docs/escaner/data
+          git diff --cached --quiet && exit 0
+          git commit -q -m "escaner $(date -u +%F)"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q && exit 0
+            sleep 7
+          done
+          exit 1
