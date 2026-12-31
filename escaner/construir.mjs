@@ -1,5 +1,5 @@
 // Arma la base del escáner: catálogo y precios de TCGplayer (Pokemon Japan) vía tcgcsv.com, más la huella de cada foto.
-import fs from 'node:fs';import sharp from 'sharp';import{feature,DIM}from'../docs/escaner/match.mjs';
+import fs from 'node:fs';import sharp from 'sharp';import{feature,DIM}from'../docs/escaner/match.mjs';import{project,KD}from'../docs/escaner/scan.mjs';
 const D=new URL('../docs/escaner/data/',import.meta.url),UA={'User-Agent':'ElCirculoEscaner/1.0 (+https://github.com/Kardeluwu/BOT-DE-CARTAS)'};
 const START=Date.now(),BUDGET=75*6e4,sleep=t=>new Promise(r=>setTimeout(r,t));
 const read=(f,x)=>{try{return JSON.parse(fs.readFileSync(new URL(f,D)))}catch{return x}};
@@ -29,6 +29,9 @@ await Promise.all(Array.from({length:6},async()=>{while(next<todo.length&&Date.n
   if(done.length%1000===999)console.log(done.length,'fotos');await sleep(60)}}));
 cards.push(...done.map(d=>d[0]));raw=Buffer.concat([raw,...done.map(d=>d[1])]);
 if(!cards.length)throw Error('No se pudo leer ninguna foto');
-save('feats.bin',raw);save('cards.json','[\n'+cards.map(c=>JSON.stringify(c)).join(',\n')+'\n]');
+save('feats.bin',raw);
+const model=new Float32Array(new Uint8Array(fs.readFileSync(new URL('../modelo.bin',D))).buffer),F=new Int8Array(raw.buffer,raw.byteOffset,raw.length),hu=new Int8Array(cards.length*KD);
+for(let i=0;i<cards.length;i++)project(model,F,i*DIM,hu,i*KD,true);save('huellas.bin',hu);
+save('cards.json','[\n'+cards.map(c=>JSON.stringify(c)).join(',\n')+'\n]');
 save('prices.json',JSON.stringify({fecha:new Date().toISOString(),p:price}).replaceAll(']],"',']],\n"'));
 console.log(cards.length,'cartas listas,',done.length,'nuevas,',miss,'sin foto,',todo.length-next,'pendientes');
