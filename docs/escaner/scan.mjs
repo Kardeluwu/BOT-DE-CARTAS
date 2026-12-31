@@ -84,9 +84,12 @@ function top(db,v,k){
 const dot=(db,i,v)=>{let s=0;const m=db.mat;for(let d=0,p=i*KD;d<KD;d+=4)s+=m[p+d]*v[d]+m[p+d+1]*v[d+1]+m[p+d+2]*v[d+2]+m[p+d+3]*v[d+3];return s/SC};
 export const T={};const tic=()=>performance.now();
 export function recognize(db,px,W,H,guide,opt={}){
-  const f=Math.max(1,Math.round(Math.min(W,H)/(opt.small||160))),t0=tic(),e=edges(px,W,H,f),t1=tic(),L=lines(e),t2=tic(),Qs=quads(e,L,opt.max||12),t3=tic(),found=Qs.map(Q=>order(Q.map(p=>[(p[0]+.5)*f,(p[1]+.5)*f])));
+  const f=Math.max(1,Math.round(Math.min(W,H)/(opt.small||160))),t0=tic(),e=edges(px,W,H,f),t1=tic(),L=lines(e),t2=tic(),Qs=quads(e,L,opt.max||(opt.near?24:12)),t3=tic(),found=Qs.map(Q=>order(Q.map(p=>[(p[0]+.5)*f,(p[1]+.5)*f])));
+  // con near, solo sirve lo que calza más o menos con el cuadro fijo del centro
+  if(opt.near&&guide){const[x,y,w,h]=guide,cx=x+w/2,cy=y+h/2,fit=q=>{const ax=q.reduce((a,p)=>a+p[0],0)/4,ay=q.reduce((a,p)=>a+p[1],0)/4,H2=(Math.hypot(q[0][0]-q[3][0],q[0][1]-q[3][1])+Math.hypot(q[1][0]-q[2][0],q[1][1]-q[2][1]))/2,up=Math.abs(q[3][0]-q[0][0])<Math.abs(q[3][1]-q[0][1]);return up&&Math.hypot(ax-cx,ay-cy)<h*.15&&H2>h*.74&&H2<h*1.2};
+    const k=found.filter(fit);found.length=0;found.push(...k)}
   const all=[...found];
-  if(guide){const[x,y,w,h]=guide;for(const s of[.94,1.04]){const a=w*s/2,b=h*s/2,cx=x+w/2,cy=y+h/2;all.push([[cx-a,cy-b],[cx+a,cy-b],[cx+a,cy+b],[cx-a,cy+b]])}}
+  if(guide){const[x,y,w,h]=guide;for(const s of opt.near?[1,.93,1.07]:[.94,1.04]){const a=w*s/2,b=h*s/2,cx=x+w/2,cy=y+h/2;all.push([[cx-a,cy-b],[cx+a,cy-b],[cx+a,cy+b],[cx-a,cy+b]])}}
   const score=new Map();let best=-1,bq=null,bg=[0,0,0,0];
   const run=(q,g,ids)=>{const v=db.vec(feature(warp(px,W,H,q,g),CW,CH));let hit=false;for(const i of ids||top(db,v,90)){const s=dot(db,i,v);if(s>(score.get(i)??-1))score.set(i,s);if(s>best){best=s;bq=q;bg=g;hit=true}}return hit};
   // ventaja sobre la mejor carta de otro nombre
@@ -99,5 +102,5 @@ export function recognize(db,px,W,H,guide,opt={}){
   const t4=tic();const rank=k=>[...score].sort((a,b)=>b[1]-a[1]).slice(0,k);
   if(best>.4){const ids=rank(40).map(x=>x[0]);for(const st of [.03,.015])for(let k=0;k<4;k++)for(const sg of[-1,1]){const g=[...bg];g[k]+=sg*st;if(run(bq,g,ids))break}}
   const t5=tic();[t1-t0,t2-t1,t3-t2,t4-t3,t5-t4].forEach((v,i)=>{T[i]=(T[i]||0)+v});T.n=(T.n||0)+1;
-  return{top:rank(50).map(([i,s])=>({i,score:s})),edge:edge(),sure:sure(),tried,quad:best>.35?moved(bq,bg):null,n:found.length,all};
+  return{top:rank(50).map(([i,s])=>({i,score:s})),real:found.includes(bq),edge:edge(),sure:sure(),tried,quad:best>.35?moved(bq,bg):null,n:found.length,all};
 }

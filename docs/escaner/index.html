@@ -6,7 +6,7 @@ html,body{height:100%;margin:0}body{background:#14121c;color:#fff;font:16px/1.4 
 select,input{font:600 16px/1.2 system-ui,sans-serif;min-height:44px;width:100%;padding:8px 10px;border-radius:12px;border:2px solid currentColor;background:#14121c;color:#fff;text-overflow:ellipsis}#col select,#col input{background:#fff;color:#1b1726}
 .bar label{flex:1;font-size:13px}.bar button{align-self:end;flex:none}.g{color:#1c6b3a}
 #cam{position:relative;flex:1;min-height:0;overflow:hidden}
-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}#ov{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#ov polygon{fill:none;stroke:#ffd02e;stroke-width:4;stroke-linejoin:round}#ov .ok{stroke:#fff;stroke-width:6}
+video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}#ov{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#ov path{fill:none;stroke:#ffd02e;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}#ov .ok{stroke:#fff}#ov .som{fill:#14121c80;stroke:none;fill-rule:evenodd}
 #tip{position:absolute;left:0;right:0;bottom:10px;text-align:center;padding:0 16px;font-weight:600;text-shadow:0 1px 5px #000}
 #luz{position:absolute;right:12px;top:12px;background:#14121c99;min-height:44px}
 #start{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:16px;padding:24px;text-align:center;background:#14121c}
@@ -14,7 +14,7 @@ h1{font-size:32px;line-height:1.05;margin:0}h2{font-size:19px;line-height:1.2;ma
 button,.b{font:600 16px/1.2 system-ui,sans-serif;min-height:48px;padding:10px 16px;border-radius:12px;border:2px solid currentColor;background:none;color:inherit;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
 .m{background:#d3202f;border-color:#d3202f;color:#fff}:focus-visible{outline:3px solid #6f93ff;outline-offset:2px}button:disabled{opacity:.45}
 #sheet,#col{background:#fff;color:#1b1726;overflow:auto;padding:12px max(16px,env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
-#sheet{height:42%;min-height:290px;flex:none;display:flex;flex-direction:column;overflow:hidden}#in{flex:1;overflow:auto;min-height:0}#vac{margin:auto;color:#625c70;text-align:center}#act{margin-top:8px;flex:none}#act button{min-height:56px;font-size:18px}#ok{flex:2}#col{position:fixed;inset:0;padding-top:calc(16px + env(safe-area-inset-top))}
+#hold{position:relative;flex:none;height:276px}#sheet{position:absolute;left:0;right:0;bottom:0;min-height:100%;max-height:72vh;border-radius:16px 16px 0 0;display:flex;flex-direction:column;overflow:hidden}#in{flex:1 1 auto;overflow:auto;min-height:0}#act{margin-top:auto!important;padding-top:8px}#vac{margin:auto;color:#625c70;text-align:center}#act{margin-top:8px;flex:none}#act button{min-height:56px;font-size:18px}#act{flex-wrap:nowrap;gap:8px}#act button{padding:8px 10px}#act .q{flex:none}#act .q button{min-height:56px;width:44px;font-size:24px}#act #de,#act #ok{font-size:16px}#ok{flex:1.3!important}#sec{margin-top:6px}#sec>*{min-height:44px;font-size:15px}#in h2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#mt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#col{position:fixed;inset:0;padding-top:calc(16px + env(safe-area-inset-top))}
 .c{display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:10px;align-items:center}.c img{width:74px;border-radius:5px}
 .s{color:#625c70;font-size:14px}.p{font-size:26px;line-height:1.1;font-weight:800}.big{font-size:40px}.w{color:#a3121f;font-weight:600}
 .r{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}.r>*{flex:1}
@@ -23,14 +23,14 @@ button,.b{font:600 16px/1.2 system-ui,sans-serif;min-height:48px;padding:10px 16
 li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #dcd8e4}ul{list-style:none;padding:0}li>div>b{display:block}li .al{grid-column:1/-1}
 </style></head><body>
 <header class="bar"><label><span id="res"></span><select id="l1" aria-label="Lista donde se guardan las cartas"></select></label><button id="open">Ver lista</button></header>
-<div id="cam"><video id="v" playsinline muted></video><svg id="ov" aria-hidden="true"><polygon id="pg"/></svg><button id="luz" hidden aria-pressed="false">Luz</button><p id="tip" role="status"></p>
+<div id="cam"><video id="v" playsinline muted></video><svg id="ov" aria-hidden="true"><path class="som" id="som"/><path id="pg"/></svg><button id="luz" hidden aria-pressed="false">Luz</button><p id="tip" role="status"></p>
 <div id="start"><h1>Escanea tus cartas japonesas</h1><p id="info">Cargando el catálogo…</p><button id="go" class="m" disabled>Abrir cámara</button><button id="ins" hidden>Instalar en el celular</button></div></div>
-<section id="sheet" hidden><p id="vac">Pasa una carta y aquí te aparece para confirmarla.</p>
-<div id="in" hidden><div class="c"><img id="im" alt=""><div><h2 id="nm"></h2><p id="mt" class="s"></p><p id="pr" class="p"></p><p id="pt" class="s"></p></div><div class="q" id="qq"><button id="mn" aria-label="Una menos">−</button><b id="qt"></b><button id="pl" aria-label="Una más">+</button></div></div>
+<div id="hold" hidden><section id="sheet"><p id="vac">Pon una carta dentro del cuadro y aquí te aparece para confirmarla.</p>
+<div id="in" hidden><div class="c"><img id="im" alt=""><div><h2 id="nm"></h2><p id="mt" class="s"></p><p id="pr" class="p"></p><p id="pt" class="s"></p></div></div>
 <p id="ya" class="w" role="status" style="margin-top:6px"></p>
 <div id="dd" hidden><p class="w" id="dt"></p><div class="al" id="ds"></div></div>
 <div class="r" id="sec"><button id="no" aria-expanded="false">No es esta</button><a id="tc" class="b" target="_blank" rel="noopener">TCGplayer</a></div><div class="al" id="alts" hidden></div></div>
-<div class="r" id="act" hidden><button id="de">Descartar</button><button id="ok" class="m">Agregar</button></div></section>
+<div class="r" id="act" hidden><button id="de">Descartar</button><div class="q" id="qq"><button id="mn" aria-label="Una menos">−</button><b id="qt"></b><button id="pl" aria-label="Una más">+</button></div><button id="ok" class="m">Agregar</button></div></section></div>
 <section id="col" hidden><div class="r" style="margin:0;align-items:center"><select id="l2" aria-label="Lista que estás viendo"></select><button id="cl" style="flex:none">Cerrar</button></div>
 <div class="r"><button id="nl">Nueva lista</button><button id="rn">Cambiar nombre</button><button id="bl">Borrar lista</button></div>
 <form class="r" id="fm" hidden><input id="nn" maxlength="40" autocomplete="off" aria-label="Nombre de la lista" placeholder="Nombre de la lista" required style="flex:1 1 100%"><button type="button" id="fc">Cancelar</button><button class="m" id="fo">Guardar</button></form>
@@ -50,15 +50,15 @@ const worker=new Worker('trabajador.mjs',{type:'module'});
 // ---- colección ----
 // cur es la carta en pantalla: n copias por agregar; done = ya se agregó
 const MANY='Hay varias ediciones con este dibujo. Toca el número de la tuya:';
-function save(){if(!cur||cur.done)return;if(job)finish();let x=mine.find(x=>x.id===cur.id&&x.s===cur.s);if(!x){const c=cards[cur.i];x={id:c[0],n:c[1],m:c[2],e:c[3],r:c[4],s:cur.s,q:0};mine.unshift(x)}x.q+=cur.n;if(cur.d)x.d=cur.d.map(i=>cards[i][0]);cur.done=true;keep();sum();paint();$('tip').textContent='Pasa la siguiente carta'}
+function save(){if(!cur||cur.done)return;if(job)finish();let x=mine.find(x=>x.id===cur.id&&x.s===cur.s);if(!x){const c=cards[cur.i];x={id:c[0],n:c[1],m:c[2],e:c[3],r:c[4],s:cur.s,q:0};mine.unshift(x)}x.q+=cur.n;if(cur.d)x.d=cur.d.map(i=>cards[i][0]);cur.done=true;keep();sum();paint();$('tip').textContent='Muévete a la siguiente carta'}
 function undo(){const x=mine.find(x=>x.id===cur.id&&x.s===cur.s);if(x){x.q-=cur.n;if(x.q<1)mine.splice(mine.indexOf(x),1)}keep();clear()}
-function clear(){job=null;cur=null;sum();$('in').hidden=$('act').hidden=true;$('vac').hidden=false;$('tip').textContent='Pasa la siguiente carta'}
+function clear(){job=null;cur=null;sum();$('in').hidden=$('act').hidden=true;$('vac').hidden=false;$('tip').textContent='Muévete a la siguiente carta'}
 const count=()=>mine.reduce((a,x)=>a+x.q,0),total=()=>mine.reduce((a,x)=>a+(val(x.id,x.s)||0)*x.q,0);
 function sum(){const n=count();$('res').textContent=`Guardando en: ${n} ${n===1?'carta':'cartas'}, ${usd(total())}`}
 function put(i,d,al){const c=cards[i];cur={n:1,...(al?{}:cur),i,id:c[0],s:prices[c[0]]?.[0]?.[0]||'',d,al:al||cur.al};paint()} // al: otras candidatas, solo cuando la carta es nueva
 function paint(){const c=cards[cur.i],p=row(cur.id,cur.s),n=p?p[1]??p[2]:null,all=prices[cur.id]||[];$('vac').hidden=true;$('in').hidden=$('act').hidden=false;$('im').src=img(c[0]);$('nm').textContent=c[1];$('mt').textContent=[c[2],c[3],c[4]].filter(Boolean).join(', ');$('pr').textContent=n?usd(n):'Sin precio';$('pr').style.fontSize=n?'':'20px';
   $('pt').textContent=n?[p[1]?'Precio de mercado':'Precio más bajo',p[0]].join(', '):'';$('tc').href='https://www.tcgplayer.com/product/'+c[0];
-  const own=L.l.map(l=>[l.c.reduce((a,x)=>a+(x.id===cur.id?x.q:0),0),l.n]).filter(x=>x[0]).map(x=>`${x[0]} en ${x[1]}`).join(' y ');$('ya').textContent=cur.done?`Agregada${cur.n>1?' x'+cur.n:''} a ${act().n}. Pasa la siguiente.`:own?`Ojo: ya tienes ${own}`:'';$('ya').className=cur.done?'g':'w';$('ya').hidden=!$('ya').textContent;
+  const own=L.l.map(l=>[l.c.reduce((a,x)=>a+(x.id===cur.id?x.q:0),0),l.n]).filter(x=>x[0]).map(x=>`${x[0]} en ${x[1]}`).join(' y ');$('ya').textContent=cur.done?`Agregada${cur.n>1?' x'+cur.n:''} a ${act().n}. Sigue con la siguiente.`:own?`Ojo: ya tienes ${own}`:'';$('ya').className=cur.done?'g':'w';$('ya').hidden=!$('ya').textContent;
   $('qt').textContent=cur.n;$('mn').disabled=cur.n<2;$('qq').hidden=$('sec').hidden=!!cur.done;$('de').textContent=cur.done?'Deshacer':'Descartar';$('ok').hidden=!!cur.done;$('ok').textContent=cur.n>1?`Agregar ${cur.n}`:'Agregar';
   $('dd').hidden=!cur.d||cur.done;if(!job)$('dt').textContent=MANY;$('ds').replaceChildren(...(cur.d||[]).map(i=>chip(i,()=>put(i,null))));$('no').setAttribute('aria-expanded','false');$('alts').hidden=true;
   $('alts').replaceChildren(...all.filter(q=>q[0]!==cur.s).map(q=>{const b=el('button',q[0]);b.append(el('small',usd(q[1]??q[2])));b.onclick=()=>{cur.s=q[0];paint()};return b}),...cur.al.filter(i=>i!==cur.i).slice(0,16).map(i=>{const b=el('button','','im'),m=new Image();m.src=img(cards[i][0]);m.alt=cards[i][1];b.append(m,el('small',cards[i][2]||cards[i][3]));b.onclick=()=>put(i,null);return b}));$('in').scrollTop=0}
@@ -71,25 +71,30 @@ addEventListener('beforeinstallprompt',e=>{e.preventDefault();inst=e;$('ins').hi
 $('ins').onclick=async()=>{if(!inst)return;inst.prompt();await inst.userChoice;inst=null;$('ins').hidden=true};
 // ---- cámara ----
 const big=document.createElement('canvas'),sm=document.createElement('canvas'),bx=big.getContext('2d'),sx=sm.getContext('2d',{willReadFrequently:true});let geo;
-function shoot(){ // usa el cuadro completo de la cámara, aunque en pantalla se vea una parte
-  const w=v.videoWidth,h=v.videoHeight,z=Math.min(1,1920/Math.max(w,h)),W=Math.round(w*z),H=Math.round(h*z);if(big.width!==W||big.height!==H){big.width=W;big.height=H;const f=480/Math.min(W,H);sm.width=Math.round(W*f);sm.height=Math.round(H*f);$('ov').setAttribute('viewBox',`0 0 ${sm.width} ${sm.height}`);$('ov').setAttribute('preserveAspectRatio','xMidYMid slice')}
-  bx.drawImage(v,0,0,W,H);sx.drawImage(big,0,0,sm.width,sm.height);const d=sx.getImageData(0,0,sm.width,sm.height),gh=Math.min(sm.height*.72,sm.width*.8/.716),gw=gh*.716;geo=W/sm.width;
-  worker.postMessage({t:'foto',px:d.data.buffer,w:sm.width,h:sm.height,guide:[(sm.width-gw)/2,(sm.height-gh)/2,gw,gh]},[d.data.buffer])}
+// cuadro fijo al centro: solo se analiza lo que está adentro y un borde chico alrededor
+function shoot(){
+  const a=$('cam').getBoundingClientRect(),vw=v.videoWidth,vh=v.videoHeight,z=Math.min(1,1920/Math.max(vw,vh)),W=Math.round(vw*z),H=Math.round(vh*z),key=[W,H,a.width|0,a.height|0].join();
+  if(!geo||geo.key!==key){big.width=W;big.height=H;const k=Math.max(a.width/W,a.height/H),gh=Math.min(a.height/k*.88,a.width/k*.84/.716),gw=gh*.716,x=(W-gw)/2,y=(H-gh)/2,cw=Math.min(W,gw*1.34),ch=Math.min(H,gh*1.26),f=480/Math.min(cw,ch);
+    sm.width=Math.round(cw*f);sm.height=Math.round(ch*f);geo={key,k:1/f,x:(W-cw)/2,y:(H-ch)/2,cw,ch,g:[(cw-gw)/2*f,(ch-gh)/2*f,gw*f,gh*f]};
+    $('ov').setAttribute('viewBox',`0 0 ${W} ${H}`);$('ov').setAttribute('preserveAspectRatio','xMidYMid slice');const q=gw*.05,L=gw*.17,X=x+gw,Y=y+gh,R=`M${x+q} ${y}H${X-q}a${q} ${q} 0 0 1 ${q} ${q}V${Y-q}a${q} ${q} 0 0 1 ${-q} ${q}H${x+q}a${q} ${q} 0 0 1 ${-q} ${-q}V${y+q}a${q} ${q} 0 0 1 ${q} ${-q}z`;
+    $('som').setAttribute('d',`M0 0H${W}V${H}H0z`+R);$('pg').setAttribute('d',R);$('pg').style.strokeWidth=4/k}
+  bx.drawImage(v,0,0,W,H);sx.drawImage(big,geo.x,geo.y,geo.cw,geo.ch,0,0,sm.width,sm.height);const d=sx.getImageData(0,0,sm.width,sm.height);
+  worker.postMessage({t:'foto',px:d.data.buffer,w:sm.width,h:sm.height,guide:geo.g},[d.data.buffer])}
 function next(){if(!on)return;if(v.readyState>=2&&v.videoWidth&&$('col').hidden&&!document.hidden)shoot();else setTimeout(next,120)}
 const refs=new Map();function ref(id){if(!refs.has(id)){if(refs.size>80)refs.clear();refs.set(id,new Promise((ok,no)=>{const m=new Image(),t=setTimeout(no,4000);m.crossOrigin='anonymous';m.onload=()=>{clearTimeout(t);try{const c=document.createElement('canvas');c.width=SW;c.height=SH;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(m,0,m.naturalHeight*Y0,m.naturalWidth,m.naturalHeight*(1-Y0),0,0,SW,SH);ok(x.getImageData(0,0,SW,SH).data)}catch(e){no(e)}};m.onerror=no;m.src=img(id,'in_1000x1000')}).catch(()=>{refs.delete(id);return null}))}return refs.get(id)}
 function low(q){ // recorta solo la parte de abajo de la carta, en alta resolución
-  const p=q.map(a=>a.map(b=>b*geo)),mix=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t],z=[mix(p[0],p[3],.82),mix(p[1],p[2],.82),p[2],p[3]],X=z.map(a=>a[0]),Y=z.map(a=>a[1]),x=Math.max(0,Math.min(...X)-6|0),y=Math.max(0,Math.min(...Y)-6|0),w=Math.min(big.width,Math.max(...X)+6)-x|0,h=Math.min(big.height,Math.max(...Y)+6)-y|0;if(w<40||h<16)return null;return{d:bx.getImageData(x,y,w,h),w,h,q:p.map(a=>[a[0]-x,a[1]-y])}}
+  const p=q.map(a=>[a[0]*geo.k+geo.x,a[1]*geo.k+geo.y]),mix=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t],z=[mix(p[0],p[3],.82),mix(p[1],p[2],.82),p[2],p[3]],X=z.map(a=>a[0]),Y=z.map(a=>a[1]),x=Math.max(0,Math.min(...X)-6|0),y=Math.max(0,Math.min(...Y)-6|0),w=Math.min(big.width,Math.max(...X)+6)-x|0,h=Math.min(big.height,Math.max(...Y)+6)-y|0;if(w<40||h<16)return null;return{d:bx.getImageData(x,y,w,h),w,h,q:p.map(a=>[a[0]-x,a[1]-y])}}
 function seenCard(r){
-  const now=performance.now(),t=r.top[0],pg=$('pg');pg.setAttribute('points',r.quad&&t?.score>.4?r.quad.map(p=>p.join()).join(' '):'');
+  const now=performance.now(),t=r.top[0],pg=$('pg');
   const inLock=lock&&t&&t.score>.38&&lock.has(t.i);if(inLock)seen=now;
   if(lock&&now-seen>600){lock=null;pg.setAttribute('class','')}
   if(job&&now-job.t0>(inLock?1300:700))finish();
   // confirma con la misma carta, quieta, durante una décima de segundo y al menos dos cuadros
-  const cc=r.quad?[0,1].map(z=>r.quad.reduce((u,q)=>u+q[z],0)/4):null,k0=t&&t.score>.53&&r.edge>.075?base(cards[t.i][1]):null;
-  if(k0){const still=run.c&&Math.hypot(cc[0]-run.c[0],cc[1]-run.c[1])<26;if(run.k===k0&&now-run.at<400&&still){run.n++;run.e=Math.max(run.e,r.edge)}else run={k:k0,n:1,t0:now,e:r.edge};run.at=now;run.c=cc}
-  const age=now-run.t0,good=k0&&run.n>=2&&(run.e>.2?age>=90:run.e>.12?age>=130:run.n>=3&&age>=200);
+  const cc=r.quad?[0,1].map(z=>r.quad.reduce((u,q)=>u+q[z],0)/4):null,k0=t&&t.score>.53&&r.edge>.03?base(cards[t.i][1]):null;
+  if(k0){const still=run.c&&Math.hypot(cc[0]-run.c[0],cc[1]-run.c[1])<26;if(run.k===k0&&now-run.at<400&&still){run.n++;run.b+=r.real;run.e=Math.max(run.e,r.edge)}else run={k:k0,n:1,b:+r.real,t0:now,e:r.edge};run.at=now;run.c=cc}
+  const age=now-run.t0,good=k0&&run.n>=2&&(run.e>.2?age>=90:run.e>.12?age>=130:run.e>.075?run.n>=3&&age>=200:run.n>=4&&age>=380&&t.score>.57&&run.b>=.6*run.n);
   const wait=cur&&!cur.done;
-  if(!good||inLock||wait){if(job&&inLock&&r.quad&&!job.wait&&job.sent)probe(r.quad);$('tip').textContent=wait?'Confirma la carta para seguir':lock?'Pasa la siguiente carta':'Pasa una carta frente a la cámara';return}
+  if(!good||inLock||wait){if(job&&inLock&&r.quad&&!job.wait&&job.sent)probe(r.quad);$('tip').textContent=wait?'Confirma la carta para seguir':lock?'Muévete a la siguiente carta':'Pon la carta dentro del cuadro';return}
   const nm=base(cards[t.i][1]);last={at:now};
   if(job)finish();const tw=r.top.filter(x=>x.score>t.score-.11&&base(cards[x.i][1])===nm).slice(0,30).map(x=>x.i);
   lock=new Set(r.top.filter(x=>x.score>t.score-.16&&base(cards[x.i][1])===nm).map(x=>x.i));seen=now;pg.setAttribute('class','ok');$('tip').textContent='Confirma la carta para seguir';ping();put(t.i,tw.length>1?tw:null,r.top.map(x=>x.i));
@@ -106,7 +111,7 @@ worker.onmessage=({data:m})=>{
 worker.onerror=()=>{$('info').textContent='Este navegador es muy antiguo para el escáner. Actualízalo y prueba de nuevo.'};
 $('go').onclick=async()=>{$('go').disabled=true;try{ac=new(window.AudioContext||window.webkitAudioContext)()}catch{}
   try{stream=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:'environment',width:{ideal:1920},height:{ideal:1080},frameRate:{ideal:30}}});v.srcObject=stream;await v.play();const t=stream.getVideoTracks()[0],c=t.getCapabilities?.()||{};if(c.focusMode?.includes('continuous'))t.applyConstraints({advanced:[{focusMode:'continuous'}]}).catch(()=>{});$('luz').hidden=!c.torch;$('luz').onclick=()=>{const y=$('luz').getAttribute('aria-pressed')!=='true';t.applyConstraints({advanced:[{torch:y}]}).then(()=>$('luz').setAttribute('aria-pressed',y)).catch(()=>{})};
-    $('start').hidden=true;$('sheet').hidden=false;$('tip').textContent='Pasa una carta frente a la cámara';on=true;next()}
+    $('start').hidden=true;$('hold').hidden=false;$('tip').textContent='Pon la carta dentro del cuadro';on=true;next()}
   catch{$('info').textContent='No pude abrir la cámara. Da el permiso en el navegador y prueba de nuevo.';$('go').disabled=false}};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&on)v.play().catch(()=>{})});
 // ---- listas ----
