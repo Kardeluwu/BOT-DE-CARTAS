@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#14121c"><meta name="robots" content="noindex"><title>Escáner japonés</title>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#14121c"><meta name="robots" content="noindex"><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-180.png"><meta name="apple-mobile-web-app-title" content="Escáner"><title>Escáner japonés</title>
 <style>
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html,body{height:100%;margin:0}body{background:#14121c;color:#fff;font:16px/1.4 system-ui,sans-serif;display:flex;flex-direction:column}
@@ -24,7 +24,7 @@ li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:ce
 </style></head><body>
 <header class="bar"><label><span id="res"></span><select id="l1" aria-label="Lista donde se guardan las cartas"></select></label><button id="open">Ver lista</button></header>
 <div id="cam"><video id="v" playsinline muted></video><svg id="ov" aria-hidden="true"><polygon id="pg"/></svg><button id="luz" hidden aria-pressed="false">Luz</button><p id="tip" role="status"></p>
-<div id="start"><h1>Escanea tus cartas japonesas</h1><p id="info">Cargando el catálogo…</p><button id="go" class="m" disabled>Abrir cámara</button></div></div>
+<div id="start"><h1>Escanea tus cartas japonesas</h1><p id="info">Cargando el catálogo…</p><button id="go" class="m" disabled>Abrir cámara</button><button id="ins" hidden>Instalar en el celular</button></div></div>
 <section id="sheet" hidden><p id="vac">Pasa una carta y aquí te aparece para confirmarla.</p>
 <div id="in" hidden><div class="c"><img id="im" alt=""><div><h2 id="nm"></h2><p id="mt" class="s"></p><p id="pr" class="p"></p><p id="pt" class="s"></p></div><div class="q" id="qq"><button id="mn" aria-label="Una menos">−</button><b id="qt"></b><button id="pl" aria-label="Una más">+</button></div></div>
 <p id="ya" class="w" role="status" style="margin-top:6px"></p>
@@ -65,6 +65,10 @@ function paint(){const c=cards[cur.i],p=row(cur.id,cur.s),n=p?p[1]??p[2]:null,al
 const chip=(i,f)=>{const c=cards[i],n=val(c[0]),b=el('button',c[2]||'Sin número');b.append(el('small',c[3].split(':')[0]+(n?', '+usd(n):'')));b.onclick=f;return b};
 $('pl').onclick=()=>{cur.n++;paint()};$('mn').onclick=()=>{cur.n--;paint()};$('ok').onclick=save;$('de').onclick=()=>cur.done?undo():clear();$('no').onclick=()=>{const h=$('alts').hidden=!$('alts').hidden;$('no').setAttribute('aria-expanded',String(!h))};
 const ping=()=>{navigator.vibrate?.(35);try{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=1250;g.gain.setValueAtTime(.12,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+.09);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+.1)}catch{}};
+// ---- instalar como app ----
+navigator.serviceWorker?.register('sw.js').catch(()=>{});navigator.storage?.persist?.().catch(()=>{});let inst=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();inst=e;$('ins').hidden=false});addEventListener('appinstalled',()=>{$('ins').hidden=true});
+$('ins').onclick=async()=>{if(!inst)return;inst.prompt();await inst.userChoice;inst=null;$('ins').hidden=true};
 // ---- cámara ----
 const big=document.createElement('canvas'),sm=document.createElement('canvas'),bx=big.getContext('2d'),sx=sm.getContext('2d',{willReadFrequently:true});let geo;
 function shoot(){ // usa el cuadro completo de la cámara, aunque en pantalla se vea una parte
