@@ -44,6 +44,7 @@ AO Geek Store: Pokémon TCG Mega Venusaur ex Premium Collection Ingles
 AO Geek Store: Pokémon TCG: Unova Heavy Hitters Premium Collection [INGLES]
 AO Geek Store: Premium Card Collection : ONE PIECE FILM RED Edition
 Addictionmodel: Pokemon TCG: Mega Charizard X EX Ultra-Premium Collection(INGLES)
+Addictionmodel: Pokemon TCG: Team Rocket's Mewtwo ex League Battle Deck - ESPAÑOL
 Addictionmodel: Pokemon TCG: Team Rocket's Mewtwo ex League Battle Deck - INGLÉS
 Addictionmodel: Pokémon TCG: Mega Rayquaza ex Premium Tournament Collection
 Addictionmodel: [STOCK] ONE PIECE CCG: Japanese 1st Anniversary Set [INGLES]
@@ -433,6 +434,7 @@ El Reino de los Duelos: Pokémon TCG: Pokémon Day 2026 Collection Inglés
 El Reino de los Duelos: Pokémon TCG: Team Rocket's Mewtwo ex League Battle Deck Inglés
 Fenix Card Store: PREVENTA: One Piece TCG: Premium Card Collection Live Action Edition Vol. 2 - Straw Hat Crew-
 Fenix Card Store: Pokemon TCG: Mega Greninja ex League Battle Deck
+Fenix Card Store: Pokemon TCG: Unova Heavy Hitters Premium Collection Case
 Filecity: ONE PIECE CARD GAME Japanese 3rd ANNIVERSARY SET (Producto en Inglés)
 Filecity: One Piece Card Game - Double Pack Set Vol. 13 (DP-13)
 Filecity: One Piece Card Game - Premium Card Collection - Best Selection Vol. 2-
@@ -452,6 +454,8 @@ Filecity: Pokémon TCG: Mega Lucario EX League Battle Deck Case (Inglés)
 Filecity: Pokémon TCG: Mega Lucario ex Figure Collection (INGLÉS).
 Filecity: Pokémon TCG: Mega Zygarde ex Premium Collection
 Filecity: Pokémon TCG: Unova Heavy Hitters Premium Collection (Inglés)
+Flexogames: One Piece Double Pack 11
+Flexogames: Pokémon: Mega Forces Tin (Q3 2026)
 Funnyko: Blind Box  Pokémon Terrarium Collection 12 Re-Ment
 Funnyko: Blind Box Pokémon Circular Diorama Collection Re-Ment
 Funnyko: Blind Box Pokémon Forest 7 Re-Ment 
@@ -495,7 +499,3 @@ Gameofmagictienda: PKM Iono's Bellibolt EX Premium Collection Español
 Gameofmagictienda: PKM TCG  Charizard ex League Battle Deck Español 
 Gameofmagictienda: PKM TCG  Charizard ex League Battle Deck Inglés 
 Gameofmagictienda: PKM TCG  Charizard ex Super Premium Collection Español 
-Gameofmagictienda: PKM TCG  Charizard ex Super Premium Collection Inglés 
-Gameofmagictienda: PKM TCG  Grand Adventure Collection Inglés 
-Gameofmagictienda: PKM TCG  Houndstone ex Box Español 
-Gameofmagictienda: PKM TCG  Houndstone ex Box Inglés 
